@@ -87,7 +87,7 @@ A reading near 0 V (many meters also beep) means a short. The surface-mount side
 
 ## Step 3: Fit the pots and jacks
 
-1. Insert the four pots into RV1-RV4 from the **front** of the PCB. Each pot only fits one way round: the three pins go in the row of three small holes, and the two mounting lugs go in the large holes. The lugs clip into the board and hold the pot in place.
+1. Insert the four pots into RV1-RV4 from the **front** of the PCB. Each pot only fits one way: the three pins go in the row of three small holes, and the two mounting lugs go in the large holes. The lugs clip into the board and hold the pot in place.
 2. Insert the eight jacks into J1-J6, J8, and J9 from the front. Make sure each one sits flat with all three legs through their holes.
 3. Don't solder anything yet.
 
@@ -100,7 +100,7 @@ A reading near 0 V (many meters also beep) means a short. The surface-mount side
 3. Rubber bands or small spring clips can be helpful to hold the faceplate and the board together while you work.
 4. Put the jack nuts back on and hand-tighten them for now.
 5. Use a small pair of pliers to rotate the jack bodies as necessary to align them squarely with each other. This step is optional, but a nice touch.
-6. Check that each pot shaft is centered in its hole, and that the PCB is parallel to the faceplate. The shafts are thinner than their holes, and only the solder will hold them, so centering them now stops the knobs rubbing later. The legs have a little play in their holes, which gives you room to adjust.
+6. Check that each pot shaft is centered in its hole, and that the PCB is parallel to the faceplate. The shafts are thinner than their holes, and only the solder will hold them, so centering them now keeps the knobs from rubbing later. The legs have a little play in their holes, which gives you room to adjust.
 
 <img src="images/assembly-4-faceplate.svg" alt="Exploded side view: pots and jacks on the PCB, the faceplate above them, and the jack nuts on top" width="720">
 
@@ -110,7 +110,7 @@ Turn the whole thing over and solder from the back of the PCB, between the surfa
 
 1. Tack one leg of each part: the square pad of each jack, and the middle pin of each pot. Then check again that the pot shafts are still centered. If one isn't, reheat that joint and adjust.
 2. Solder the remaining pins and pads.
-3. Solder the eight large mounting-lug pads of the pots. They connect to ground, so they take a little longer to heat. Hold the iron on until the solder flows into the hole.
+3. Solder the eight large mounting-lug pads of the pots. They connect to ground, so they take a little longer to heat. Keep the iron on the pad until the solder flows into the hole.
 4. Snug the nuts down. Don't overtighten: it can strip the jack threads or damage the panel.
 
 > **Using panel-mount style jacks?** The oval pads also take jacks like the CUI MJ-3507. Their tip and switch pins go into the board, but the sleeve is a solder lug on the jack, not a pin. Tack the tip pin instead of the square pad, then solder a short wire from each jack's sleeve lug to its square pad. Without the wire, the jack has no ground.
@@ -131,7 +131,7 @@ Repeat the Step 2 short test on the header pins. Then plug a patch cable into ea
 
 ### With power
 
-Connect the module to your case (see [Install](#step-8-install)), with the red stripe on -12 V at both ends, and power on. If anything gets hot or smells, power off at once and check the power cable.
+Connect the module to your case (see [Install](#step-8-install)), with the red stripe on -12 V at both ends, and power on. If anything gets hot or smells, power off right away and check the power cable.
 
 With nothing plugged into the inputs, measure each output with the multimeter on DC volts. Plug a patch cable into the output and probe its tip and sleeve.
 

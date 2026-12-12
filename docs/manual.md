@@ -40,7 +40,7 @@ The panel has four identical channels, numbered 1 to 4 from the top. Each channe
 
 ### Knobs
 
-Each knob sets how much of the input reaches the output, and which way up:
+Each knob sets how much of the input reaches the output, and whether it's inverted:
 
 | Knob position | Output |
 |---------------|--------|
@@ -84,7 +84,7 @@ Turn Knob 1 left of center and the envelope comes out inverted: instead of openi
 
 <img src="images/patch-2-depth.svg" alt="An LFO patched into In 2, with Out 2 going to a VCO's pulse width CV input and Knob 2 turned a little to the right" width="360">
 
-Plenty of CV inputs have no level control, so a full-size LFO sweeps them from end to end. Patch the LFO through a channel and use its knob to set the depth. Just right of center gives a small movement, and left of center reverses the LFO's direction.
+Plenty of CV inputs have no level control, so a full-level LFO sweeps them from end to end. Patch the LFO through a channel and use its knob to set the depth. Just right of center gives a small movement, and left of center reverses the LFO's direction.
 
 ### Offset an LFO
 
@@ -105,7 +105,7 @@ Channel 3 sets the LFO's depth. In 4 is empty, so Knob 4 gives a steady voltage 
 1. Turn your case off.
 2. Connect a 10-pin to 16-pin Eurorack power cable to the header on the back of the module. The red stripe goes to **-12 V**, marked "Red Stripe" and "-12v" on the board. At the bus board end, the red stripe also goes to -12 V, which is usually marked on the bus.
 3. Put the module in any free 6HP space.
-4. Fix it in place with two M3 rack screws. Don't overtighten them.
+4. Secure it with two M3 rack screws. Don't overtighten them.
 5. Turn the case on, and check that turning a knob with an empty input moves its output between -5 V and +5 V.
 
 The module is protected against a cable plugged in backwards, but don't rely on it. Always check the red stripe before you power on.
