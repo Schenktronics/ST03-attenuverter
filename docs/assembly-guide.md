@@ -26,12 +26,13 @@ Check your kit against this list before you start (full details in the [BOM](BOM
 - Multimeter with continuity (beep), diode test, and DC voltage modes
 - Small pliers (optional, for squaring up the jacks)
 - Nut driver or wrench for the jack nuts (optional, but less likely to scratch the panel than pliers)
+- 3D-printed solder jig (optional, see [Building with the solder jig](#building-with-the-solder-jig-optional))
 
 ## Before you start
 
 - The board has two sides. The **back** has the surface-mount parts, and it's printed "ST-03 v1.1 / Attenuverter", "schenktronics.com", "Red Stripe", and "-12v" and "+12v" by the power header. The **front** has the outlines for the pots and jacks (RV1-RV4, J1-J6, J8, and J9).
 - Build in this order: the power header first, then the pots and jacks. The header is easier to reach before anything else is in the way.
-- **Don't solder the pots or jacks until the faceplate is on.** The faceplate holds them in line while you solder.
+- **Don't solder the pots or jacks until the faceplate is on.** The faceplate holds them in line while you solder. If you have a 3D printer, the [solder jig](#building-with-the-solder-jig-optional) does that job instead, and you fit the faceplate after soldering.
 
 ### First time soldering?
 
@@ -44,6 +45,21 @@ You only need the basics for this kit:
 - Leaded solder (63/37 or 60/40 tin/lead) is easier to learn with than lead-free: it melts at a lower temperature and flows more easily. Lead-free works fine too, with a slightly hotter iron. Use whichever you prefer.
 - If you use leaded solder, wash your hands when you're done, and don't eat, drink, or smoke while you're soldering. Wipe down your work surface afterward, and keep solder away from kids.
 - Solder somewhere with some airflow, and keep your face to the side of the fumes, not right above them. The fumes primarily come from the flux, not the metals in the solder, but they can irritate your lungs.
+
+## Building with the solder jig (optional)
+
+The jig is a 3D-printable block that holds the four pots and eight jacks square and centered while you solder them, in place of the faceplate. Download [ST-03_Solder_Jig.stl](../hardware/jig/ST-03_Solder_Jig.stl) and print it in PLA, pockets facing up, with no supports. It fits the jacks supplied in the kit. Panel-mount style jacks won't fit it.
+
+Fit the power header and check for shorts first (Steps 1 and 2). Then:
+
+1. Take the nuts off the jacks.
+2. Push the pots and jacks into the front of the PCB, as in Step 3. Don't solder them yet.
+3. Lower the jig over the parts, pockets down, with the end engraved "J1" over J1. Wiggle it until every pot and jack seats in its pocket, with the pot shafts in the round holes.
+4. Turn the whole stack over so the jig sits on the bench and the back of the PCB faces up.
+5. Solder all 44 joints, including the pots' eight large mounting-lug pads (see Step 5). The board sits 4 mm above the jig, so the plastic stays clear of the iron.
+6. Lift the board out of the jig.
+
+Then fit the faceplate and nuts (Step 4), and snug the nuts down. Don't overtighten: it can strip the jack threads or damage the panel. Everything is already soldered and centered, so skip Step 5 and go on to fit the knobs (Step 6).
 
 ## Step 1: Fit the power header
 
