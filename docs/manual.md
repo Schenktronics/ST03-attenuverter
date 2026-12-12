@@ -18,7 +18,7 @@ It's an active module, so it needs ±12 V from your case's power supply.
 | Panel | 30 x 128.5 mm |
 | Depth | 20 mm |
 | Power | 16 mA on +12 V, 9 mA on -12 V, no +5 V. 10-pin header. |
-| Protection | Reverse-power diodes and resettable fuses on both rails, and clamp diodes on each input |
+| Protection | A resettable fuse and a reverse-biased diode on each power rail, and clamp diodes on each input |
 | Jacks | 8 x 3.5 mm mono (TS): 4 inputs, 4 outputs |
 | Controls | 4 x knobs with a printed zero mark (100 kΩ linear potentiometers) |
 | Range | x-1 (fully counterclockwise) to 0 (center) to x1 (fully clockwise) |
@@ -108,7 +108,7 @@ Channel 3 sets the LFO's depth. In 4 is empty, so Knob 4 gives a steady voltage 
 4. Secure it with two M3 rack screws. Don't overtighten them.
 5. Turn the case on, and check that turning a knob with an empty input moves its output between -5 V and +5 V.
 
-The module is protected against a cable plugged in backwards, but don't rely on it. Always check the red stripe before you power on.
+Always check the red stripe before you power on. If the cable is plugged in backwards, the fuses trip, but that may not be enough to protect the chips.
 
 ## Circuit
 
@@ -116,4 +116,4 @@ Each channel is one section of a TL074 quad op-amp (U1), wired as a differential
 
 The inputs are switched jacks. Their normalling contacts connect to a 5.0 V reference (U2, an LM4040, fed from +12 V through a 1 kΩ resistor), so each unplugged input sees +5 V.
 
-The power input has a resettable fuse and a reverse-biased diode on each rail. If the power cable is plugged in backwards, the diodes conduct and the fuses trip, protecting the circuit. The schematic is in [hardware/attenuverter/Attenuverter.kicad_sch](../hardware/attenuverter/Attenuverter.kicad_sch).
+The power input has a resettable fuse and a reverse-biased diode on each rail. If the power cable is plugged in backwards, the diodes conduct and the fuses trip. That limits the current, but some still flows through the chips and may damage them, so don't leave a reversed cable plugged in. The schematic is in [hardware/attenuverter/Attenuverter.kicad_sch](../hardware/attenuverter/Attenuverter.kicad_sch).

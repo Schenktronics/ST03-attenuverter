@@ -15,7 +15,7 @@ A 6HP Eurorack quad attenuverter from **Schenktronics**. Each of its four channe
 - Four channels, each turning a signal down, off, or inverting it
 - Knobs with a printed zero mark at the top of their travel
 - Inputs normalled to +5 V: four manual offset voltages when nothing's plugged in
-- Reverse-power protection on both rails
+- A resettable fuse on each power rail
 - Kits come with the surface-mount parts already soldered and tested: 54 through-hole joints to build
 
 ## Documentation
