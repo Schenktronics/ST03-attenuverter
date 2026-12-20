@@ -5,7 +5,7 @@
 
 # ST-03 Attenuverter
 
-A 6HP Eurorack quad attenuverter from **Schenktronics**. Each of its four channels scales a signal anywhere from x1, through zero, to x-1 (inverted). Every input is normalled to +5 V, so with nothing plugged in, each channel is a manual offset from -5 V to +5 V.
+A 6HP Eurorack quad attenuverter from **Schenktronics**. Each of its four channels attenuates or inverts a signal, anywhere from full level, through zero, to full level inverted. Every input is normalled to +5 V, so with nothing plugged in, each channel is a manual offset from -5 V to +5 V.
 
 <img src="docs/images/outline-front.svg" alt="Attenuverter front panel" width="160">
 
