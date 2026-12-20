@@ -1,6 +1,6 @@
 # ST-03 Attenuverter: Assembly Guide
 
-The board in this kit comes with all the surface-mount parts already soldered by the board house and tested by me, so you only solder the through-hole parts: the power header, the jacks, and the pots. That's 54 solder joints and about 45-60 minutes.
+The board in this kit comes with all the surface-mount parts already soldered and tested, so you only solder the through-hole parts: the power header, the jacks, and the pots. That's 54 solder joints and about 45-60 minutes.
 
 <img src="images/outline-bare-parts.svg" alt="The faceplate and the bare PCB, before assembly" width="260">
 
